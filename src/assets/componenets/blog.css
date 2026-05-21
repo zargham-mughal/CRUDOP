@@ -1,0 +1,178 @@
+/* Container Layout */
+.blog-container {
+    max-width: 800px;
+    margin: 40px auto;
+    padding: 20px;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    color: #e2e8f0;
+    /* Light gray text */
+    background-color: #1a1a1a;
+    /* Dark charcoal card container background */
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.3);
+}
+
+.blog-container h2 {
+    color: #ffffff;
+    /* Crisp white headers */
+    font-size: 1.8rem;
+    margin-bottom: 20px;
+    border-bottom: 2px solid #2d2d2d;
+    /* Subtle dark border separator */
+    padding-bottom: 10px;
+}
+
+/* Form Styles */
+.blog-form {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    background: #262626;
+    /* Slightly lighter gray surface for the form card */
+    padding: 25px;
+    border-radius: 8px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.2);
+    margin-bottom: 40px;
+}
+
+.blog-input,
+.blog-textarea {
+    width: 100%;
+    padding: 12px;
+    background-color: #333333;
+    /* Dark background inside input fields */
+    border: 1px solid #444444;
+    /* Muted border */
+    border-radius: 6px;
+    font-size: 1rem;
+    color: #ffffff;
+    /* White text when user types */
+    box-sizing: border-box;
+    transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+/* Dynamic placeholder color adjusting */
+.blog-input::placeholder,
+.blog-textarea::placeholder {
+    color: #777777;
+    /* Darker muted placeholder text */
+}
+
+.blog-textarea {
+    min-height: 120px;
+    resize: vertical;
+}
+
+.blog-input:focus,
+.blog-textarea:focus {
+    outline: none;
+    border-color: #007bff;
+    box-shadow: 0 0 0 3px rgba(0, 123, 255, 0.25);
+}
+
+/* Button Grouping & Styling */
+.form-buttons {
+    display: flex;
+    gap: 10px;
+}
+
+.btn {
+    padding: 12px 24px;
+    font-size: 1rem;
+    font-weight: 600;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: background-color 0.2s, transform 0.1s;
+}
+
+.btn:active {
+    transform: scale(0.98);
+}
+
+.btn-submit {
+    background-color: #007bff;
+    color: white;
+    flex: 1;
+}
+
+.btn-submit:hover {
+    background-color: #0056b3;
+}
+
+.btn-cancel {
+    background-color: #4a5568;
+    color: white;
+}
+
+.btn-cancel:hover {
+    background-color: #2d3748;
+}
+
+/* Feed & Blog Card Styles */
+.blog-feed {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.blog-card {
+    background: #262626;
+    /* Matching inner card surface backgrounds */
+    padding: 25px;
+    border-radius: 8px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.2);
+    border-left: 5px solid #007bff;
+    transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.blog-card:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.4);
+}
+
+.blog-card h3 {
+    margin: 0 0 12px 0;
+    color: #ffffff;
+    /* White title on individual posts */
+    font-size: 1.4rem;
+}
+
+.blog-card p {
+    margin: 0 0 20px 0;
+    color: #cbd5e1;
+    /* Light gray text for readable text bodies */
+    line-height: 1.6;
+    white-space: pre-wrap;
+}
+
+/* Card Action Buttons */
+.card-actions {
+    display: flex;
+    gap: 10px;
+    justify-content: flex-end;
+}
+
+.btn-edit {
+    background-color: #3a3f47;
+    color: #e2e8f0;
+    padding: 8px 16px;
+    font-size: 0.9rem;
+}
+
+.btn-edit:hover {
+    background-color: #4e5561;
+}
+
+.btn-delete {
+    background-color: #4c1d1d;
+    /* Deep dark red background */
+    color: #fca5a5;
+    /* Light pinkish-red text */
+    padding: 8px 16px;
+    font-size: 0.9rem;
+}
+
+.btn-delete:hover {
+    background-color: #7f1d1d;
+}
